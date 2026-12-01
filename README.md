@@ -45,6 +45,24 @@ Uses synthetic nonprofit data and emphasizes
 accuracy, privacy, transparency, and human
 oversight.
 
+## Evaluation
+
+`evals/cases.json` defines 10 manual evaluation cases (calculation
+accuracy, tool selection, parameters, invalid input, unknown programs,
+fabricated metrics, AI policy, human approval). Results are in
+`evals/results.md`.
+
+Self-scored result: **10/10**. See `examples/human-review.md` for a
+demonstration of the human review workflow.
+
+Limitations:
+
+- Self-scored by the same assistant that ran the cases, so not independent.
+- Each case was run once; results may vary between runs.
+- Small suite using synthetic data, not a robust benchmark.
+- Human approval is a demonstrated process, not an enforced software control.
+- Some tool error messages were generic (see `evals/results.md`).
+
 ## Technology Stack
 
 Python, MCP SDK 2.3.0, JSON-RPC, Claude Code.
